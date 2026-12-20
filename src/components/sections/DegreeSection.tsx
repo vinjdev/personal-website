@@ -11,7 +11,7 @@ const degrees = [
     {
         title: "Master i informatikk",
         school: "NTNU",
-        period: "2026 - nå",
+        period: "2026 - Nå",
         done: false,
     }
 ]

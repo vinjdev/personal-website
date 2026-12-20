@@ -8,7 +8,7 @@ import { TechSection } from "../components/sections/TechSection"
 
 export const Home = () => {
     return (
-        <div className="flex overflow-hidden min-h-screen bg-background gap-1 p-2">
+        <div className="flex overflow-hidden h-dvh bg-background gap-1 p-2">
             <div className="flex w-1/6 flex-col gap-1">
                 <DegreeSection />
                 <TechSection />

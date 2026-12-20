@@ -1,3 +1,7 @@
 export const Home = () => {
-    return <div>hello</div>
+    return (
+        <div className="min-h-screen bg-background">
+            hello
+        </div>
+    )
 }

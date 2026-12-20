@@ -1,0 +1,8 @@
+import type { ComponentProps } from "react";
+
+export const Panel = ({ className = "", ...props }): ComponentProps<"div"> => (
+    <div
+        className={`min-h-0 rounded-xl border border-border bg-card p-5 inset-shadow-sm ${className}`}
+        {...props}
+    />
+)

@@ -1,3 +1,3 @@
 export const NotFound = () => {
-    return <div>Not found</div>
+    return <div>ikke funnet :/</div>
 }

@@ -14,7 +14,7 @@ export const ThemeToggle = () => {
     return (
         <button
             onClick={() => setIsLightMode((d) => !d)}
-            className="rounded-2xl border border-border bg-background px-3 py-1"
+            className="rounded-2xl border border-border bg-background px-3 py-1 hover:bg-border"
         >
             {isDarkMode ? (
                 <Sun className="h-6 w-6 text-yellow-300" />

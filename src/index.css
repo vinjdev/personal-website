@@ -1,39 +1,41 @@
 @import "tailwindcss";
 
 @theme {
-    --color-border: hsl(var(--border));
-    --color-background: hsl(var(--background));
-    --color-foreground: hsl(var(--foreground));
+    --color-border: var(--border);
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
 
-    --color-primary: hsl(var(--primary));
-    --color-primary-foreground: hsl(var(--primary-foreground));
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
 
-    --color-card: hsl(var(--card));
+    --color-card: var(--card);
 }
 
 @layer base {
     :root {
-        --background: 0 0% 100%;
-        --foreground: 222 47% 11%;
+        --background: #ffffff;
+        --foreground: #0f1729;
 
-        --card: 210 20% 96%;
-        --border: 210 20% 91%;
+        --card: #f3f5f7;
+        --border: #e3e8ed;
 
-        --primary: 250 47% 60%;
-        --primary-foreground: 210 40% 98%;
-
+        --primary: #7969c9;
+        --primary-foreground: #f8fafc;
     }
 
     .dark {
-        --background: 222 40% 12%;
-        --foreground: 213 31% 91%;
+        --background: #242424;
+        --foreground: #ebebeb;
 
-        --card: 222 47% 6%;
-        --border: 222 33% 20%;
+        --card: #1a1a1a;
+        --border: #0f0f0f;
 
-        --primary: 250 65% 65%;
-        --primary-foreground: 213 31% 91%;
-
+        --primary: #7f6ce0;
+        --primary-foreground: #ebebeb;
+    }
+    body {
+        background-color: var(--background);
+        color: var(--foreground);
     }
 }
 

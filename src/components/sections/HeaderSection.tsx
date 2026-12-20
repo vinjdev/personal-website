@@ -1,4 +1,5 @@
 import { Panel } from "../layout/Panel"
+import { ThemeToggle } from "./ThemeToggle"
 
 export const HeaderSection = () => {
     return (
@@ -6,6 +7,7 @@ export const HeaderSection = () => {
             <header className="text-center text-lg font-semibold">
                 Vinjar Aurstad Berland
             </header>
+            <ThemeToggle />
         </Panel>
     )
 }

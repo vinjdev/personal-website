@@ -25,7 +25,7 @@ export const DegreeSection = () => {
             </h2>
 
             <div className="mt-3 flex flex-col gap-3">
-                {degrees.map((d) => (
+                {degrees.toReversed().map((d) => (
                     <div key={d.title} className="flex items-start gap-2">
                         {d.done ? (
                             <CheckCircle2 className="mt-0.5 h-4 w-4" />

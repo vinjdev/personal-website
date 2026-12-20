@@ -4,20 +4,24 @@ import { FooterSection } from "../components/sections/FooterSection"
 import { HeaderSection } from "../components/sections/HeaderSection"
 import { HeroSection } from "../components/sections/HeroSection"
 import { ProjectSection } from "../components/sections/ProjectSection"
+import { TechSection } from "../components/sections/TechSection"
 
 export const Home = () => {
     return (
-        <div className="flex flex-row min-h-screen bg-background gap-1">
-            <div className="flex flex-col gap-1">
+        <div className="flex overflow-hidden min-h-screen bg-background gap-1 p-2">
+            <div className="flex w-1/6 flex-col gap-1">
                 <DegreeSection />
+                <TechSection />
                 <AboutMe />
             </div>
-            <div>
+            <div className="flex flex-1 flex-col gap-1">
                 <HeaderSection />
                 <HeroSection />
                 <FooterSection />
             </div>
-            <ProjectSection />
+            <div className="flex w-1/4 flex-col gap-1">
+                <ProjectSection />
+            </div>
         </div>
     )
 }

@@ -2,8 +2,8 @@ import { Panel } from "../layout/Panel"
 
 export const FooterSection = () => {
     return (
-        <Panel>
-            <h2 className="text-lg font-semibold">hello</h2>
+        <Panel className="flex-none">
+            <h2 className="text-center text-lg font-semibold">hello</h2>
         </Panel>
     )
 }

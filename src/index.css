@@ -30,13 +30,13 @@
 
 @layer base {
     :root {
-        --background: #ffffff;
-        --foreground: #0f1729;
+        --background: #D0CECF;
+        --foreground: #565656;
 
-        --card: #f3f5f7;
-        --border: #e3e8ed;
+        --card: #D0CECF;
+        --border: #8B8A88;
 
-        --primary: #005FB8;
+        --primary: #4E90B1;
         --primary-foreground: #f8fafc;
     }
 

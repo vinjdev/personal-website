@@ -8,18 +8,18 @@ import { TechSection } from "../components/sections/TechSection"
 
 export const Home = () => {
     return (
-        <div className="flex overflow-hidden h-dvh bg-background gap-1 p-2">
-            <div className="flex w-1/6 flex-col gap-1">
+        <div className="flex overflow-hidden h-dvh bg-background gap-0.5 p-2">
+            <div className="flex w-1/6 gap-1 flex-col">
                 <DegreeSection />
                 <TechSection />
                 <AboutMe />
             </div>
-            <div className="flex flex-1 flex-col gap-1">
+            <div className="flex flex-1 flex-col">
                 <HeaderSection />
                 <HeroSection />
                 <FooterSection />
             </div>
-            <div className="flex w-1/4 flex-col gap-1">
+            <div className="flex w-1/4 flex-col">
                 <ProjectSection />
             </div>
         </div>

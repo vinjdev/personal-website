@@ -25,20 +25,20 @@ export const ProjectSection = () => {
         <Panel className="flex flex-col overflow-hidden">
             <h2 className="text-center text-lg font-semibold">Prosjekter</h2>
 
-            <div className="mt-3 flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto pr-1">
+            <div className="mt-3 flex min-h-0 flex-1 flex-col gap-2 overflow-x-auto pr-1">
                 {projects.map((p) => (
                     <a
                         key={p.title}
                         href={p.link}
                         target="_blank"
                         rel="noreferrer"
-                        className="group overflow-hidden rounded-xl border border-border bg-foreground/5 transition-colors hover:border-primary/50"
+                        className="group shrink-0 overflow-hidden rounded-xl border border-border bg-border/5 transition-colors hover:border-primary/50"
                     >
                         <img
                             src={p.image}
                             alt={p.title}
                             loading="lazy"
-                            className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                            className="aspect-video w-full object-cover transition-transform duration-300"
                         />
                         <div className="p-3">
                             <div className="flex items-center justify-between gap-2">

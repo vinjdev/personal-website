@@ -7,7 +7,7 @@ const tech = [
     },
     {
         label: "Teknologier",
-        items: ["PostgresSQL", "TimescaleDB", "MongoDB", "Docker", "OpenGL 3.3/4.6", "MQTT"],
+        items: ["PostgreSQL", "TimescaleDB", "MongoDB", "Docker", "OpenGL 3.3/4.6", "MQTT"],
     },
     {
         label: "Utviklingsverktøy",

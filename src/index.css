@@ -16,7 +16,7 @@
     font-display: swap;
 }
 
-@theme {
+@theme inline {
     --font-sans: "JetBrains Mono NF", monospace;
     --color-border: var(--border);
     --color-background: var(--background);

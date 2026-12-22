@@ -6,3 +6,15 @@ RUN bun install --frozen-lockfile
 
 COPY . .
 RUN bun run build
+
+FROM oven/bun:1-slim
+
+WORKDIR /app
+
+RUN bun add -g serve
+
+COPY --from=build /app/dist ./dist
+
+EXPOSE 4173
+
+CMD ["serve", "-s", "dist", "-l", "4173"]

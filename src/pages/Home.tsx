@@ -19,14 +19,14 @@ export const Home = () => {
     const [tab, setTab] = useState<TabId>(tabs[0].id);
 
     return (
-        <div className="flex h-dvh flex-col bg-background gap-0.5 p-2 lg:flex-row lg-overflow-hidden">
+        <div className="flex h-dvh flex-col bg-background gap-0.5 p-2 lg:flex-row lg:overflow-hidden">
             <nav className="flex shrink-0 gap-1 lg:hidden">
                 {tabs.map((t) => (
                     <button
                         key={t.id}
                         onClick={() => setTab(t.id)}
                         aria-current={tab === t.id}
-                        className={`flex-1 rounded-xl border mb-2 px-3 py-2 text-sm font-medium transition-color ${
+                        className={`flex-1 rounded-xl border mb-2 px-3 py-2 text-sm font-medium transition-colors ${
                             tab === t.id ? "border-primary bg-border/15" : "border-border text-foreground/60"
                         }`}
                     >

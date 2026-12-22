@@ -2,6 +2,10 @@ import { Panel } from "../layout/Panel"
 
 const about = [
     {
+        title: "Demomesser",
+        text: "Har bidratt til å sette opp nettsiden til demomesser.no",
+    },
+    {
         title: "Skiskyting",
         text: "Har hatt en aktiv karriere som skiskytter/langrennsloper frem til 2024",
     },
